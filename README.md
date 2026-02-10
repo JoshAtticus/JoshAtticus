@@ -2,4 +2,7 @@
   <img src="header.png" style="width: 97.5%">
 </p>
 
-I'm a developer from Australia! Some of my best projects are visible below. I'll update this README someday
+## Hey! I'm Josh 😁 
+I'm a 15 year old developer and student from Australia.
+
+You can check out my featured work in the pinned repos below, or see my website pinned to the sidebar.
